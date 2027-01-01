@@ -2,7 +2,7 @@
 
 | Date | Problem | Difficulty | Solution |
 | :--- | :--- | :---: | :--- |
-| 01 Jan | TBD | TBD | [Code](./01/solution.cpp) |
+| 01 Jan | Split into Sorted Subsequences | TBD | [Code](./01/solution.cpp) |
 | 02 Jan | TBD | TBD | [Code](./02/solution.cpp) |
 | 03 Jan | TBD | TBD | [Code](./03/solution.cpp) |
 | 04 Jan | TBD | TBD | [Code](./04/solution.cpp) |

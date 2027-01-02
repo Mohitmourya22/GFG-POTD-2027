@@ -1,14 +1,31 @@
 // Date: 02 January 2027
-// Problem: TBD
+// Problem: Subarrays with Max in Range
 // Difficulty: TBD
 // GFG: TBD
-// TODO: Replace this starter with the daily POTD solution.
 
 #include <bits/stdc++.h>
 
 using namespace std;
 
 class Solution {
-public:
-    // Add the required POTD method here.
+  private:
+    long long countAtMost(vector<int>& arr, int bound) {
+        long long total = 0;
+        long long currentLen = 0;
+
+        for (int num : arr) {
+            if (num <= bound) {
+                currentLen++;
+                total += currentLen;
+            } else {
+                currentLen = 0;
+            }
+        }
+        return total;
+    }
+
+  public:
+    int countSubarrays(vector<int>& arr, int l, int r) {
+        return static_cast<int>(countAtMost(arr, r) - countAtMost(arr, l - 1));
+    }
 };

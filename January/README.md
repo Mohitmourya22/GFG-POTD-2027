@@ -3,7 +3,7 @@
 | Date | Problem | Difficulty | Solution |
 | :--- | :--- | :---: | :--- |
 | 01 Jan | Split into Sorted Subsequences | TBD | [Code](./01/solution.cpp) |
-| 02 Jan | TBD | TBD | [Code](./02/solution.cpp) |
+| 02 Jan | Subarrays with Max in Range | TBD | [Code](./02/solution.cpp) |
 | 03 Jan | TBD | TBD | [Code](./03/solution.cpp) |
 | 04 Jan | TBD | TBD | [Code](./04/solution.cpp) |
 | 05 Jan | TBD | TBD | [Code](./05/solution.cpp) |
